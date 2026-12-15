@@ -1,19 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <script>
+    // Older releases still fetch appcast.xml on GitHub Pages.
+    if (location.hostname === "overseedai.github.io") {
+      location.replace("https://overwhisper.overseed.ai/" + location.search + location.hash);
+    }
+  </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Overwhisper - Free Dictation for Mac</title>
   <meta name="description" content="Overwhisper is a free Mac dictation app. Press a shortcut, speak, and your words appear where you were typing. Private by default, with optional cloud transcription.">
   <meta name="theme-color" content="#2346f2">
-  <link rel="canonical" href="https://overseedai.github.io/overwhisper/">
+  <link rel="canonical" href="https://overwhisper.overseed.ai/">
   <link rel="icon" type="image/png" href="icon.png">
   <link rel="apple-touch-icon" href="icon.png">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://overseedai.github.io/overwhisper/">
+  <meta property="og:url" content="https://overwhisper.overseed.ai/">
   <meta property="og:title" content="Overwhisper - Free Dictation for Mac">
   <meta property="og:description" content="Overwhisper is a free Mac dictation app. Press a shortcut, speak, and your words appear where you were typing. Private by default, with optional cloud transcription.">
-  <meta property="og:image" content="https://overseedai.github.io/overwhisper/icon.png">
+  <meta property="og:image" content="https://overwhisper.overseed.ai/icon.png">
   <meta name="twitter:card" content="summary">
   <link rel="preload" href="fonts/google-sans-flex-rounded.woff2" as="font" type="font/woff2" crossorigin>
   <style>

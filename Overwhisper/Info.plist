@@ -35,7 +35,7 @@
     <key>NSPrincipalClass</key>
     <string>NSApplication</string>
     <key>SUFeedURL</key>
-    <string>https://overseedai.github.io/overwhisper/appcast.xml</string>
+    <string>https://overwhisper.overseed.ai/appcast.xml</string>
     <key>SUPublicEDKey</key>
     <string>TVbKW7Eho/pA8YdxeGAkauxjL+AsgcE4k9fzhTXVqhA=</string>
     <key>SUEnableAutomaticChecks</key>
